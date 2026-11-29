@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### 6.0.50 (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** accept sharp patch releases from 0.35.6 ([#158](https://github.com/microlinkhq/splashy/issues/158)) ([1bb6303](https://github.com/microlinkhq/splashy/commit/1bb6303f1b6b2b82c892a946f36bf5cce798f480))
+
 ### 6.0.49 (2026-11-15)
 
 
